@@ -24,3 +24,186 @@ Use the command: git add .
 10. How do you commit staged changes?
 Use the command: git commit -m "commit message".
 
+Intermediate Git Questions
+11. What is a merge conflict?
+A merge conflict occurs when changes in different branches interfere with each other, requiring manual resolution.
+12. How do you resolve a merge conflict?
+Edit the conflicting files to resolve differences and then stage the resolved files with git add.
+13. What is a tag in Git?
+A tag is a reference to a specific point in the Git history, often used to mark releases.
+14. How do you create a tag?
+Use the command: git tag .
+15. What is a remote repository?
+A remote repository is a version of your project hosted on the internet or network.
+16. How do you add a remote repository?
+Use the command: git remote add .
+17. How do you view the commit history?
+Use the command: git log.
+18. How do you undo the last commit?
+Use the command: git reset --soft HEAD~1.
+19. What is the purpose of a .gitignore file?
+A .gitignore file specifies intentionally untracked files that Git should ignore.
+20. How do you remove a file from Git without deleting it from the filesystem?
+Use the command: git rm --cached .
+Advanced Git Questions
+21. What is rebasing in Git?
+Rebasing is the process of moving or combining a sequence of commits to a new base commit.
+22. How do you perform an interactive rebase?
+Use the command: git rebase -i .
+23. What is a Git hook?
+Git hooks are scripts that run automatically on specific Git events.
+24. How do you create a Git hook?
+Place an executable script in the .git/hooks directory with the name of the hook (e.g., pre-commit).
+25. What is the difference between git reset and git revert?
+git reset moves the branch pointer backward and can alter commit history. git revert creates a new commit that undoes changes.
+26. How do you squash commits?
+Use interactive rebase: git rebase -i , and change pick to squash for the commits you want to combine.
+27. What is git cherry-pick?
+git cherry-pick applies the changes from a specific commit onto the current branch.
+28. How do you apply a patch in Git?
+Use the command: git apply .
+29. What is git bisect?
+git bisect is a tool used to find the commit that introduced a bug by performing a binary search through the commit history.
+30. How do you use git bisect?
+Start with git bisect start, mark a commit as good with git bisect good , and mark a commit as bad with git bisect bad .
+Expert Git Questions
+31. What is Git stash?
+Git stash temporarily shelves changes in the working directory that are not ready to be committed.
+32. How do you create a stash?
+Use the command: git stash.
+33. How do you apply a stash?
+Use the command: git stash apply.
+34. How do you list stashes?
+Use the command: git stash list.
+35. What is the difference between git merge and git rebase?
+git merge combines changes from different branches, creating a merge commit. git rebase moves or combines a sequence of commits to a new base.
+36. How do you force push to a remote repository?
+Use the command: git push --force.
+37. What is git reflog?
+git reflog records changes made to the tip of branches and other references.
+38. How do you view the reflog?
+Use the command: git reflog.
+39. What is git fsck?
+git fsck verifies the connectivity and validity of objects in the repository.
+40. How do you verify the integrity of a repository?
+Use the command: git fsck.
+More Real-time Scenarios and Solutions
+41. How do you rename a branch?
+•	Rename the current branch: git branch -m new-branch-name.
+•	Rename a branch from another branch: git branch -m old-branch-name new-branch-name.
+42. How do you delete a remote branch?
+Use the command: git push origin --delete .
+43. How do you ignore changes to a tracked file?
+Use the command: git update-index --assume-unchanged .
+44. How do you track changes again to a previously ignored file?
+Use the command: git update-index --no-assume-unchanged .
+45. What is a bare repository?
+A bare repository is a repository that doesn’t have a working directory and is typically used as a remote repository.
+46. How do you create a bare repository?
+Use the command: git init --bare.
+47. How do you export a Git repository to a tar file?
+Use the command: git archive --format=tar --output=.tar .
+48. How do you import a repository from a tar file?
+Use the command: tar -xvf .tar.
+49. How do you view changes made in a specific commit?
+Use the command: git show .
+50. How do you undo changes in the working directory?
+Use the command: git checkout -- .
+Additional Intermediate Questions
+51. How do you find a specific commit based on a message?
+Use the command: git log --grep="".
+52. How do you set up a global Git configuration?
+Use the command: git config --global user.name "Your Name" and git config --global user.email "your.email@example.com".
+53. How do you set up a Git alias?
+Use the command: git config --global alias. .
+54. What is the difference between HEAD, FETCH_HEAD, ORIG_HEAD, and MERGE_HEAD?
+•	HEAD: The current commit your working directory points to.
+•	FETCH_HEAD: The branch you last fetched from.
+•	ORIG_HEAD: The original head before performing a destructive operation.
+•	MERGE_HEAD: The commit(s) you’re merging in.
+55. How do you reset a file to a specific commit?
+Use the command: git checkout -- .
+56. How do you compare changes between two branches?
+Use the command: git diff .
+57. What is a submodule in Git?
+A submodule is a repository embedded inside another repository.
+58. How do you add a submodule?
+Use the command: git submodule add .
+59. How do you update a submodule?
+Use the command: git submodule update --remote.
+60. How do you remove a submodule?
+Use the commands:
+git submodule deinit -f path/to/submodule
+git rm -f path/to/submodule
+Additional Advanced Questions
+61. How do you create a patch from the last commit?
+Use the command: git format-patch -1.
+62. How do you apply a patch file?
+Use the command: git apply .
+63. How do you create a custom Git command?
+Create an executable script named git- and place it in your PATH.
+64. What is the use of the git rerere command?
+git rerere stands for "reuse recorded resolution" and helps in reusing conflict resolutions.
+65. How do you enable rerere in Git?
+Use the command: git config --global rerere.enabled true.
+66. How do you archive a specific branch in Git?
+Use the command: git archive --format=zip --output=.zip .
+67. How do you view the differences between the staged and working directory?
+Use the command: git diff --cached.
+68. How do you amend a commit with new changes?
+Use the command: git commit --amend.
+69. How do you clean the working directory by removing untracked files?
+Use the command: git clean -f.
+70. How do you list all the branches merged into the current branch?
+Use the command: git branch --merged.
+Git Advanced Real-time Scenarios and Solutions (Continued)
+71. How do you list all unmerged branches?
+Use the command: git branch --no-merged.
+72. How do you create a new branch and switch to it immediately?
+Use the command: git checkout -b .
+73. How do you fetch and merge changes from a remote branch?
+Use the command: git pull origin .
+74. How do you list all remote branches?
+Use the command: git branch -r.
+75. How do you remove a remote-tracking branch?
+Use the command: git branch -dr .
+76. How do you find the author of a specific line in a file?
+Use the command: git blame .
+77. How do you compare the working directory with the index?
+Use the command: git diff.
+78. How do you compare the index with the last commit?
+Use the command: git diff --cached.
+79. How do you view changes made by a specific commit?
+Use the command: git show .
+80. How do you rename a remote?
+Use the command: git remote rename .
+Git Expert Real-time Scenarios and Solutions
+81. How do you set up a Git server?
+1.	Install Git on the server.
+2.	Create a bare repository: git init --bare /path/to/repo.git.
+3.	Set up SSH access for users.
+82. How do you configure Git to use a proxy?
+Use the command: git config --global http.proxy http://proxy.example.com:8080.
+83. How do you list the contents of a commit?
+Use the command: git ls-tree -r .
+84. How do you list all tags in a repository?
+Use the command: git tag.
+85. How do you delete a local tag?
+Use the command: git tag -d .
+86. How do you delete a remote tag?
+Use the command: git push origin --delete .
+87. How do you view the differences between two commits?
+Use the command: git diff .
+88. How do you bisect to find a bug?
+1.	Start with: git bisect start.
+2.	Mark the current commit as bad: git bisect bad.
+3.	Mark an earlier commit as good: git bisect good .
+4.	Continue marking commits until the bad commit is found.
+89. How do you rebase a branch onto another branch?
+Use the command: git rebase .
+90. How do you resolve rebase conflicts?
+1.	Edit the conflicting files.
+2.	Use git add to stage the resolved files.
+3.	Continue the rebase: git rebase --continue.
+
+
