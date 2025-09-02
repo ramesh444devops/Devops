@@ -1,0 +1,26 @@
+What is Git?
+  Git is a version control system used for tracking changes in computer files. It is generally used for source code management in software development. 
+  Git is used to tracking changes in the source code. The distributed version control tool is used for source code management.
+
+Basic Git Questions
+1. What is Git?
+Git is a distributed version control system used to track changes in source code during software development.
+2. What is a repository in Git?
+A repository is a storage location for software packages, which includes the entire history of changes and revisions.
+3. How do you initialize a new Git repository?
+Use the command: git init.
+4. How do you clone a repository?
+Use the command: git clone .
+5. What is a commit in Git?
+A commit is a snapshot of the project’s state at a specific point in time.
+6. How do you create a new branch in Git?
+Use the command: git branch .
+7. How do you switch to a different branch?
+Use the command: git checkout .
+8. What is the difference between git fetch and git pull?
+git fetch downloads changes from the remote repository without integrating them. git pull downloads and merges changes.
+9. How do you stage changes for a commit?
+Use the command: git add .
+10. How do you commit staged changes?
+Use the command: git commit -m "commit message".
+
